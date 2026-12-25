@@ -1,6 +1,6 @@
 # My Portfolio - Ricky Zheng
 
-**Public URL (pending publication):** 	https://zhengricky.github.io/Portfolio/
+**Public URL (pending publication):** https://zhengricky.github.io/Portfolio/
 
 ## About the project
 
